@@ -32,3 +32,8 @@ The cost for all the staffs is $56. I bought a kit and I think this kit is valua
 
 This is my demo video.
 https://youtu.be/BAKm03sK7Ak
+
+Reference:
+https://www.arduino.cc/en/Main/ArduinoBoardUno
+https://www.arduino.cc/en/Tutorial/HelloWorld
+https://learn.adafruit.com/ds1307-real-time-clock-breakout-board-kit/understanding-the-code
