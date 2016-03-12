@@ -8,6 +8,8 @@ The microcontroller for my project is Ardunio UNO. The operating voltage for the
 
 image::http://www.atomsindustries.com/assets/images/items/1078/1078.jpg[ds1307]
 
+image::http://house4u.com.ua/photos/solar-controller/arduino-ds1307-sch.jpg[ds1307 wiring]
+
 The clock module I use is called DS 1307. Ds 1307 is IC for real time clock and it can counts seconds, minutes, hours, date of the month, day of the week, and year with leap-year. This module can adjust the day automatically. For example there are 31 days in January 30 days in April and 28 days in February in leap year. This clock module use I2C include SCL and SDA (can send and receive data), which communicate with Ardunio. 
 
 My clock module has DS 1370 and AT24C32. I will choose this module because it already has the resistance and the capacitors on this board. I don’t need to use AT24C32 so I will just use the left side of this module. There are two ways to use this module. The first way is use this module without battery. We connect the clock module to the computer; the clock module will show the same time as the computer showed. If we add a battery to this clock module, the clock will work by itself without connect power supply. I am using the first way. I connected the vcc to 5V and ground to ground. I also connect SCL and SDA to analog input 4 and 5.  This is the picture for wiring diagram and module.
