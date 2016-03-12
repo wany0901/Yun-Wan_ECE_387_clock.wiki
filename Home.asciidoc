@@ -30,4 +30,5 @@ image::https://cdn.sparkfun.com/assets/learn_tutorials/3/1/0/Arduino_circuit_11_
 
 The cost for all the staffs is $56. I bought a kit and I think this kit is valuable. This kit includes breadboard, several chips, wires, LCD and pushbuttons. I learned a lot by doing this project and I think digital clock is using a lot now. We will use digital clock in computer, phone and anyplace you need track the time. There are two big benefits to use digital clock. First one is digital clock is easier to read. The second one is digital clock chip can work by itself without the power supply because itself has a battery which can supply 5V to this chip. 
 
+This is my demo video.
 https://youtu.be/BAKm03sK7Ak
