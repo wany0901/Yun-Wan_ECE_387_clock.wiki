@@ -17,7 +17,7 @@ I use LCD 1602 as my output. This LCD has a parallel interface. It has a registe
 
 
 The add value for my project is buzzer. I add a buzzer for my real time clock to realize people the sharp time. For example o’clock sharp. 
-https://github.com/Arduino_circuit_11_01.png
+
 This is my code. In the beginning, I set the digital I/O input 12,11,5,4,3 and 2 for ICD and use 8 for buzzer. In my first if loop, I said if the clock module doesn’t work, the LCD will show “RTC is not running!” Then I use icd.print to transfer the time and data to the LCD screen. In my last part of the code, I said if the minutes and seconds both equal 0, then the buzzer will start work for 1 second. 
 
 The cost for all the staffs is $56. I bought a kit and I think this kit is valuable. This kit includes breadboard, several chips, wires, LCD and pushbuttons. I learned a lot by doing this project and I think digital clock is using a lot now. We will use digital clock in computer, phone and anyplace you need track the time. There are two big benefits to use digital clock. First one is digital clock is easier to read. The second one is digital clock chip can work by itself without the power supply because itself has a battery which can supply 5V to this chip. 
