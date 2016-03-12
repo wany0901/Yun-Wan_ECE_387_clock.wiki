@@ -15,6 +15,8 @@ My clock module has DS 1370 and AT24C32. I will choose this module because it al
 
 image::http://www.dfrobot.com/wiki/images/thumb/e/e8/I2C_LCD1602_TOY0046.jpg/400px-I2C_LCD1602_TOY0046.jpg[lcd 1602]
 
+image::https://www.arduino.cc/en/uploads/Tutorial/LCD_Base_bb_Fritz.png[wiring]
+
 I use LCD 1602 as my output. This LCD has a parallel interface. It has a register pin, a Red/White pin, an enable pin, 8 data pins, a display contrast pin, a power supply pin and LED backlight pin (+ and -). The code is very simply and easy to use. Here is the wiring diagram and the LCD Board. 
 
 
