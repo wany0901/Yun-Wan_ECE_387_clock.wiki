@@ -1,7 +1,7 @@
 
 Introduction:
 	The real time clock is used to keep record off time and to displays time. It is very useful for our daily life, so I decided to design a LCD digital clock by using the LCD, clock chip and Arduino UNO. 
-image::https://www.arduino.cc/en/uploads/Main/ArduinoUno_R3_Front_450px.jpg
+image::https://www.arduino.cc/en/uploads/Main/ArduinoUno_R3_Front_450px.jpg[arduino uno]
 
 The microcontroller for my project is Ardunio UNO. The operating voltage for the Arduino UNO is 5V, which is enough for my clock module and LCD. It has 14 digital I/O pins and 6 analog input pins. The DC current per I/O pin is 20 mA. I use Ardunio UNO to control my clock chip and LCD. 
 
