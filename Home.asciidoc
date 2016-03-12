@@ -6,6 +6,7 @@ image::https://www.arduino.cc/en/uploads/Main/ArduinoUno_R3_Front_450px.jpg[ardu
 
 The microcontroller for my project is Ardunio UNO. The operating voltage for the Arduino UNO is 5V, which is enough for my clock module and LCD. It has 14 digital I/O pins and 6 analog input pins. The DC current per I/O pin is 20 mA. I use Ardunio UNO to control my clock chip and LCD. 
 
+image::http://www.atomsindustries.com/assets/images/items/1078/1078.jpg[ds1307]
 
 The clock module I use is called DS 1307. Ds 1307 is IC for real time clock and it can counts seconds, minutes, hours, date of the month, day of the week, and year with leap-year. This module can adjust the day automatically. For example there are 31 days in January 30 days in April and 28 days in February in leap year. This clock module use I2C include SCL and SDA (can send and receive data), which communicate with Ardunio. 
 
